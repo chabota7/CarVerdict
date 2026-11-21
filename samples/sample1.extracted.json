@@ -1,0 +1,111 @@
+{
+  "auction_house": null,
+  "auction_date": null,
+  "lot_number": "20388",
+  "make": "TOYOTA",
+  "model": "LAND CRUISER",
+  "trim_grade_text": "ZX",
+  "model_year": 2009,
+  "mileage_km": 180079,
+  "mileage_unit_on_sheet": "km",
+  "engine_cc": 4600,
+  "transmission": "FAT",
+  "fuel_type": "Gasoline",
+  "colour": "Black",
+  "overall_grade": "3.5",
+  "interior_grade": "B",
+  "exterior_grade": null,
+  "damage_marks": [
+    {
+      "code": "A2",
+      "location": "front bumper",
+      "description": "scratch"
+    },
+    {
+      "code": "A3",
+      "location": "hood",
+      "description": "scratch"
+    },
+    {
+      "code": "A3U1",
+      "location": "roof",
+      "description": "scratch and dent"
+    },
+    {
+      "code": "AU2",
+      "location": "tailgate",
+      "description": "scratch and dent"
+    },
+    {
+      "code": "A2",
+      "location": "rear bumper",
+      "description": "scratch"
+    },
+    {
+      "code": "A3",
+      "location": "front left fender",
+      "description": "scratch"
+    },
+    {
+      "code": "A3",
+      "location": "front left door",
+      "description": "scratch"
+    },
+    {
+      "code": "A3",
+      "location": "rear left door",
+      "description": "scratch"
+    },
+    {
+      "code": "A3",
+      "location": "rear left fender",
+      "description": "scratch"
+    },
+    {
+      "code": "C2",
+      "location": "rear left fender",
+      "description": "corrosion"
+    },
+    {
+      "code": "A3",
+      "location": "front right fender",
+      "description": "scratch"
+    },
+    {
+      "code": "A2",
+      "location": "front right door",
+      "description": "scratch"
+    },
+    {
+      "code": "A2",
+      "location": "rear right door",
+      "description": "scratch"
+    },
+    {
+      "code": "A2",
+      "location": "rear right fender",
+      "description": "scratch"
+    }
+  ],
+  "repair_noted_on_sheet": null,
+  "inspector_notes_original": "Interior dirt / scratches / scuffs\nSeat wrinkles\nStudless tires\nWheel / door-mirror scratches\nUnderbody rust / corrosion (many)\nExterior light scratches (many)",
+  "inspector_notes_english": "Interior dirt / scratches / scuffs\nSeat wrinkles\nStudless tires\nWheel / door-mirror scratches\nUnderbody rust / corrosion (many)\nExterior light scratches (many)",
+  "equipment_features": [
+    "Sunroof",
+    "Leather seats",
+    "TV",
+    "Navigation",
+    "Power steering",
+    "Power windows",
+    "Airbag",
+    "Backup camera",
+    "ETC",
+    "Roof rails",
+    "Cruise control",
+    "Aftermarket aero parts"
+  ],
+  "starting_price": null,
+  "price_currency": null,
+  "uncertain_fields": [],
+  "sheet_language": "English"
+}
