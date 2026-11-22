@@ -23,18 +23,18 @@
     },
     {
       "code": "A3",
-      "location": "hood",
+      "location": "windshield",
       "description": "scratch"
     },
     {
       "code": "A3U1",
       "location": "roof",
-      "description": "scratch and dent"
+      "description": "scratch, dent"
     },
     {
       "code": "AU2",
-      "location": "tailgate",
-      "description": "scratch and dent"
+      "location": "rear hatch",
+      "description": "scratch, dent"
     },
     {
       "code": "A2",
@@ -58,12 +58,12 @@
     },
     {
       "code": "A3",
-      "location": "rear left fender",
+      "location": "rear left quarter panel",
       "description": "scratch"
     },
     {
       "code": "C2",
-      "location": "rear left fender",
+      "location": "rear left quarter panel",
       "description": "corrosion"
     },
     {
@@ -83,7 +83,7 @@
     },
     {
       "code": "A2",
-      "location": "rear right fender",
+      "location": "rear right quarter panel",
       "description": "scratch"
     }
   ],
