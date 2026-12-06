@@ -2,7 +2,7 @@
 
 **Upload a used-car auction sheet. Get a plain-language check of its risks and what to ask before you buy.**
 
-- Live demo: [PASTE YOUR LIVE APP URL]
+- Live demo: https://carverdict.streamlit.app/
 - Demo video: [PASTE YOUR VIDEO URL]
 - Built for SLAY HACKS 2026
 
