@@ -155,6 +155,7 @@ with st.sidebar:
     )
 
 uploaded = st.file_uploader("Auction sheet (JPG, PNG, WebP or PDF)", type=["jpg", "jpeg", "png", "webp", "pdf"])
+st.caption("Works best with clear, English-language sheets. Japanese sheets are experimental, so check the values against the original.")
 if uploaded and st.button("Analyse sheet", type="primary"):
     data = uploaded.getvalue()
     key = hashlib.sha256(data).hexdigest()
